@@ -1,0 +1,185 @@
+{% extends "base.html" %} {% block title %}Home{% endblock %} {% block content
+%}
+
+<!-- Hero Carousel -->
+<div id="heroCarousel" class="carousel slide mb-4" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img
+        src="{{ url_for('static', filename='images/campus.jpeg') }}"
+        class="d-block w-100"
+        alt="Campus"
+      />
+      <div class="carousel-caption d-none d-md-block">
+        <h2>Welcome to University of Kashmir - North Campus</h2>
+        <p><strong>NAAC Accredited Grade 'A+'</strong></p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img
+        src="{{ url_for('static', filename='images/lab.jpg') }}"
+        class="d-block w-100"
+        alt="Labs"
+      />
+      <div class="carousel-caption d-none d-md-block">
+        <h2>Modern Labs</h2>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img
+        src="{{ url_for('static', filename='images/park.jpg') }}"
+        class="d-block w-100"
+        alt="Park"
+      />
+      <div class="carousel-caption d-none d-md-block">
+        <h2>Green Campus Parks</h2>
+      </div>
+    </div>
+  </div>
+  <button
+    class="carousel-control-prev"
+    type="button"
+    data-bs-target="#heroCarousel"
+    data-bs-slide="prev"
+  >
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button
+    class="carousel-control-next"
+    type="button"
+    data-bs-target="#heroCarousel"
+    data-bs-slide="next"
+  >
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<!-- About Section -->
+<div class="container mb-5" id="about">
+  <h3 class="pb-2 border-bottom">About the University</h3>
+  <p>
+    The University of Kashmir - North Campus is dedicated to excellence in
+    education, research, and innovation. Established to nurture talent and
+    provide world-class facilities, the campus is a hub of vibrant academic
+    life.
+  </p>
+  <div class="row mt-3 align-items-center">
+    <div class="col-md-4" id="director">
+      <img
+        src="{{ url_for('static', filename='images/director.jpeg') }}"
+        class="img-fluid rounded shadow border"
+        alt="Director"
+      />
+    </div>
+    <div class="col-md-8">
+      <blockquote
+        class="blockquote bg-light p-3 border-start border-primary rounded"
+      >
+        <p>
+          "Our vision is to empower students with knowledge, skills, and values
+          for a brighter future."
+        </p>
+        <br />
+        <footer class="blockquote-footer">
+          Dr. Sheikh Ghulam Mohammad<br />
+          <small class="text-muted">Director, North Campus</small>
+        </footer>
+      </blockquote>
+    </div>
+  </div>
+</div>
+
+<!-- Facilities Section -->
+<div class="container mb-5" id="facilities">
+  <h3>Campus Facilities</h3>
+  <div class="row">
+    <div class="col-md-3">
+      <img
+        src="{{ url_for('static', filename='images/lab.jpg') }}"
+        class="img-fluid rounded mb-2"
+        alt="Lab"
+      />
+
+      <p class="text-center"><strong>Labs</strong></p>
+    </div>
+    <div class="col-md-3">
+      <img
+        src="{{ url_for('static', filename='images/bus.jpg') }}"
+        class="img-fluid rounded mb-2"
+        alt="Bus"
+      />
+      <p class="text-center"><strong>Transport</strong></p>
+    </div>
+    <div class="col-md-3">
+      <img
+        src="{{ url_for('static', filename='images/park.jpg') }}"
+        class="img-fluid rounded mb-2"
+        alt="Park"
+      />
+
+      <p class="text-center"><strong>Parks</strong></p>
+    </div>
+    <div class="col-md-3">
+      <img
+        src="{{ url_for('static', filename='images/library.jpg') }}"
+        class="img-fluid rounded mb-2"
+        alt="Library"
+      />
+
+      <p class="text-center"><strong>Library</strong></p>
+    </div>
+  </div>
+</div>
+
+<!-- Achievements Section -->
+<div class="container mb-5" id="achievements">
+  <h3 class="text-center mb-4">🎓 Achievements</h3>
+  <div class="row g-4 justify-content-center">
+    <div class="col-md-4">
+      <div class="card shadow-sm h-100 border-0 bg-light">
+        <div class="card-body text-center">
+          <i class="bi bi-journal-text display-5 text-primary mb-3"></i>
+          <h5 class="card-title">Research Excellence</h5>
+          <p class="card-text">
+            13 Research Papers published by faculty across national and
+            international journals.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow-sm h-100 border-0 bg-light">
+        <div class="card-body text-center">
+          <i class="bi bi-award display-5 text-success mb-3"></i>
+          <h5 class="card-title">Student Success</h5>
+          <p class="card-text">
+            Students qualified prestigious exams like NET, JRF, and GATE with
+            flying colors.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card shadow-sm h-100 border-0 bg-light">
+        <div class="card-body text-center">
+          <i class="bi bi-people display-5 text-warning mb-3"></i>
+          <h5 class="card-title">Academic Engagement</h5>
+          <p class="card-text">
+            National seminars and workshops organized to foster research and
+            collaboration.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer bg-white text-black text-center" id="footer1">
+  <p>University of Kashmir - North Campus, Delina, Baramulla</p>
+  <p>Email: info@uok.edu.in | Phone: +91-XXXX-XXXXXX</p>
+</footer>
+
+{% endblock %}

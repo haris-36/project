@@ -1,0 +1,54 @@
+{% extends "base.html" %} {% block title %}Departments{% endblock %} {% block
+content %}
+<!-- <h2 class="mb-4 text-left">Departments</h2> -->
+<div class="row" id="department">
+  {% for dept in departments %}
+  <div class="col-md-4 mb-4">
+    <div class="card h-100 shadow-sm">
+      <img
+        src="{{ url_for('static', filename='images/' + (dept.image or 'default.jpg')) }}"
+        class="card-img-top"
+        alt="{{ dept.name }}"
+      />
+      <div class="card-body text-center">
+        <h5 class="card-title">{{ dept.name }}</h5>
+
+        <div class="d-flex justify-content-center gap-2">
+          <a
+            href="{{ url_for('department_courses', id=dept.id) }}"
+            class="btn btn-primary w-40"
+            >View Details</a
+          >
+
+          {% if dept.name == 'B.Tech CSE' %}
+          <a href="{{ url_for('cse_info') }}" class="btn btn-info"
+            >Department Info</a
+          >
+          {% elif dept.name == 'Department of Management Studies' %}
+          <a href="{{ url_for('management_info') }}" class="btn btn-info"
+            >Department Info</a
+          >
+          {% elif dept.name == 'Department of English' %}
+          <a href="{{ url_for('english_info') }}" class="btn btn-info"
+            >Department Info</a
+          >
+          {% elif dept.name == 'Department of Computer Science' %}
+          <a href="{{ url_for('cs_info') }}" class="btn btn-info"
+            >Department Info</a
+          >
+          {% elif dept.name == 'Department of Teacher Education' %}
+          <a href="{{ url_for('teacher_info') }}" class="btn btn-info"
+            >Department Info</a
+          >
+          {% elif dept.name == 'Department of Botany' %}
+          <a href="{{ url_for('botany_info') }}" class="btn btn-info"
+            >Department Info</a
+          >
+          {% endif %}
+        </div>
+      </div>
+    </div>
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}
